@@ -72,9 +72,6 @@ Building an AI-powered platform focused on improving developer productivity and 
 ### 💰 – Money Lending Platform
 A lending SaaS platform focused on managing lending operations, and financial workflows.
 
-### ♠️ Preflop – Poker Platform
-A poker application integrating Stripe payment functionality and interactive user experiences.
-
 ### 🏫 School Borrowing Platform
 A school-oriented application with Twilio integrations to support communication workflows.
 
