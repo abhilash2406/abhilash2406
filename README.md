@@ -69,14 +69,6 @@ Building an AI-powered platform focused on improving developer productivity and 
 - Backend API development and service integration.
 - Focus on scalable architecture and user experience.
 
-### 💰 – Money Lending Platform
-A lending SaaS platform focused on managing lending operations, and financial workflows.
-
-### 🏫 School Borrowing Platform
-A school-oriented application with Twilio integrations to support communication workflows.
-
-### 🏢 CRM Application Revamp
-Worked on modernizing ERP application workflows and improving development processes, including AI-assisted  request evaluation.
 
 ---
 
